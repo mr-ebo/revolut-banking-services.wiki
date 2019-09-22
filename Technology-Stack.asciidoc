@@ -1,0 +1,16 @@
+It was strictly required that the implementation should use only lightweight frameworks (FW). Particularly, Spring should have *not* being used.
+
+== The Web Framework
+
+After a short survey on popular lightweight FWs, a few candidates emerged:
+
+- Vert.x
+- ktor
+- http4k
+- javalin
+
+My first choice was Vert.x because it's well-regarded for being exceptionally lightweight, well-documented, and actively maintained by a large community. But after a few days coding with Vert.x, I've found some parts on my implementation was missing the aimed simplicity for the project. That's when I decided to switch to ktor that proved to be the best combination of simplicity, lightweight, and performance.
+
+== The Persistence Layer
+
+While researching the ktor FW, I've discovered the https://github.com/JetBrains/Exposed[JetBrains Exposed] ORM FW. I decided to give it a try, and so far I didn't find a issue with this new FW.
