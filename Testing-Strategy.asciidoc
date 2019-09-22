@@ -3,4 +3,4 @@ Basically, the adopted strategy was:
 - Implement only acceptance tests (AT), using the application public API. The database is never directly accessed, neither for initialization nor for test validation;
 - Unit tests would have been implemented on-demand, just in case some execution path could not be explored by ATs.
 
-Currently, no UTs was necessary since the Code Coverage from the ATs is 100%.
+Currently, no UTs was necessary since the Code Coverage achieved by the ATs is 100%.
